@@ -13,6 +13,6 @@ Partners <br>
 Fundings <br>
 Donations <br>
 ROI/Payback <br>
-Can I use the collaborative stories? (see an example of collaborative story) <br>
+Can I use the collaborative stories? (see an [example of collaborative story](https://www.pythonanywhere.com/user/haka/files/home/haka/static/story.txt)) <br>
 Can I publish the collaborative stories created by the community? <br>
 When can we have the micro/transcript tool ?

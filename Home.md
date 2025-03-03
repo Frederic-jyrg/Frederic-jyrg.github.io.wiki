@@ -6,13 +6,13 @@ Conclusion: to date the website is entirely dedicated to JaarJaar project.
 
 ***
 
-Welcome to Jaarjaar wiki!
+# Welcome to Jaarjaar wiki!
 
-Details of the project
-Partners
-Fundings
-Donations
-ROI/Payback
-Can I use the public stories?
-Can I publish the stories created by the community?
+## Details of the project
+Partners <br>
+Fundings <br>
+Donations <br>
+ROI/Payback <br>
+Can I use the collaborative stories? (see an example of collaborative story) <br>
+Can I publish the collaborative stories created by the community? <br>
 When can we have the micro/transcript tool ?

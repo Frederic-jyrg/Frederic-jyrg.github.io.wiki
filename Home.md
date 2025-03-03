@@ -6,7 +6,7 @@ Conclusion: to date the website is entirely dedicated to JaarJaar project.
 
 ***
 
-# Welcome to Jaarjaar wiki!
+# [Jaarjaar wiki](https://github.com/Frederic-jyrg/jaarjaar/wiki)
 
 ## Details of the project
 Partners <br>
